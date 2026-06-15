@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="prsm" content="1.0">
+<meta name="generator" content="Claude Opus 4.8">
+<title>Lumina · Annual Review 2026</title>
+<script type="application/prsm+json" id="prsm-content">{"schema":"prsm/1.0","lang":"it","eyebrow":"Lumina · Annual Review 2026","title":"Un anno che si esplora","subtitle":"Crescita, prodotto e community in un report sealed: un file, interattivo, offline, tuo per sempre.","meta":{"author":"Lumina Labs","date":"13 giugno 2026","generatedBy":"Claude Opus 4.8"},"blocks":[{"type":"callout","tone":"info","text":"**L'evoluzione naturale del PDF.** Il PDF ha liberato il documento dalla stampante: un file, identico ovunque, tuo per sempre. PRSM eredita quelle virtù e aggiunge ciò che l'era AI chiede: dati che si esplorano, non si sfogliano."},{"type":"callout","tone":"ok","text":"**Anno record.** Ricavi raddoppiati, ritenzione ai massimi, prodotto raddoppiato in funzionalità — tutto qui dentro, niente da scaricare."},{"type":"kpis","items":[{"value":"€4.8M","label":"Ricavi annui","delta":"+112%"},{"value":"128K","label":"Utenti attivi","delta":"+74%"},{"value":"94%","label":"Ritenzione","delta":"+9%"},{"value":"73","label":"NPS","delta":"+11"}]},{"type":"section","title":"Perché è l'evoluzione del PDF","blocks":[{"type":"markdown","md":"Il **PDF (1993)** ha fatto un patto rivoluzionario: porta tutto con sé — font, layout, immagini — e si apre identico su qualunque schermo, offline, per decenni. Una fotografia perfetta del documento.\n\n**PRSM** mantiene lo stesso patto — *un solo file, sealed, offline, immortale* — ma cambia la natura del documento: da fotografia statica a superficie **viva**. Stessi pregi, nuovo potere."}]},{"type":"section","title":"Ricavi per trimestre","blocks":[{"type":"tabs","tabs":[{"label":"Q1","blocks":[{"type":"chart","chart":"area","title":"Ricavi Q1 (k€)","data":[{"label":"Gen","value":210},{"label":"Feb","value":235},{"label":"Mar","value":255}]}]},{"label":"Q2","blocks":[{"type":"chart","chart":"area","title":"Ricavi Q2 (k€)","data":[{"label":"Apr","value":300},{"label":"Mag","value":340},{"label":"Giu","value":360}]}]},{"label":"Q3","blocks":[{"type":"chart","chart":"area","title":"Ricavi Q3 (k€)","data":[{"label":"Lug","value":400},{"label":"Ago","value":430},{"label":"Set","value":470}]}]},{"label":"Q4","blocks":[{"type":"chart","chart":"area","title":"Ricavi Q4 (k€)","data":[{"label":"Ott","value":540},{"label":"Nov","value":600},{"label":"Dic","value":660}]}]}]}]},{"type":"section","title":"Da dove arrivano i ricavi","blocks":[{"type":"chart","chart":"pie","title":"Per canale (%)","data":[{"label":"Mobile","value":46},{"label":"Web","value":33},{"label":"API","value":14},{"label":"Partner","value":7}]},{"type":"chart","chart":"bar","title":"Per regione (%)","data":[{"label":"EMEA","value":38},{"label":"AMER","value":31},{"label":"APAC","value":21},{"label":"LATAM","value":10}]}]},{"type":"section","title":"Simula il 2027","blocks":[{"type":"whatif","title":"Proiezione ricavi","base":4.8,"unit":"M€","min":0,"max":150,"value":60,"label":"Crescita annua ipotizzata"}]},{"type":"section","title":"Prodotti top","blocks":[{"type":"table","title":"Tocca un'intestazione per ordinare","columns":["Prodotto","Ricavi","Utenti","Crescita"],"rows":[["Lumina Pro","€2.1M","52K","+88%"],["Lumina Team","€1.4M","31K","+140%"],["Lumina API","€0.8M","12K","+205%"],["Lumina Free","€0.5M","33K","+44%"]]}]},{"type":"accordion","items":[{"title":"Momenti chiave del 2026","open":true,"text":"Lancio di Lumina Team, API pubblica, 100K utenti, Series A."},{"title":"Metodo","text":"Dati aggregati dal warehouse interno, normalizzati per valuta. Proiezioni illustrative."},{"title":"Note","text":"Report dimostrativo con dati fittizi, esempio del formato .prsm (sealed)."}]},{"type":"quote","text":"Un report non dovrebbe essere una fotografia. Dovrebbe rispondere alle tue domande.","cite":"Lumina Labs"},{"type":"sources","items":[{"label":"Dati dimostrativi (fittizi)"},{"label":"Formato PrismaView .prsm","url":"https://prismaview.dotsid.net/"}]}]}</script>
+<style>
+:root{
+  --bg:#f5f6fc; --fg:#13141b; --muted:#697084; --card:#ffffff; --line:rgba(20,22,46,.09);
+  --accent:#6366f1; --accent2:#06b6d4; --grape:#a855f7; --ok:#10b981; --warn:#f59e0b;
+  --shadow:0 24px 60px -28px rgba(40,44,110,.5);
+}
+@media (prefers-color-scheme:dark){
+  :root{ --bg:#080912; --fg:#eef0fa; --muted:#9aa1bc; --card:#13141f; --line:rgba(255,255,255,.10);
+    --accent:#8b93ff; --accent2:#22d3ee; --grape:#c084fc; --shadow:0 26px 70px -30px rgba(0,0,0,.8); }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+html,body{margin:0}
+body{background:var(--bg);color:var(--fg);
+  font:16px/1.65 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",system-ui,sans-serif;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.aura{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+.aura b{position:absolute;border-radius:50%;filter:blur(70px);opacity:.55;will-change:transform;animation:drift 24s ease-in-out infinite}
+.aura b:nth-child(1){width:50vw;height:50vw;top:-16vw;left:-10vw;background:radial-gradient(circle,var(--accent),transparent 70%)}
+.aura b:nth-child(2){width:44vw;height:44vw;top:16vh;right:-14vw;background:radial-gradient(circle,var(--accent2),transparent 70%);animation-delay:-8s}
+.aura b:nth-child(3){width:38vw;height:38vw;bottom:-14vw;left:30vw;background:radial-gradient(circle,var(--grape),transparent 70%);opacity:.4;animation-delay:-15s}
+@keyframes drift{0%,100%{transform:translate3d(0,0,0) scale(1)}33%{transform:translate3d(4vw,3vh,0) scale(1.08)}66%{transform:translate3d(-3vw,5vh,0) scale(.94)}}
+.wrap{max-width:880px;margin:0 auto;padding:40px 20px 80px}
+.hero{padding:18px 0 6px}
+.eyebrow{display:inline-block;font-size:12px;font-weight:850;letter-spacing:.13em;text-transform:uppercase;color:var(--accent);
+  padding:6px 13px;border:1px solid color-mix(in srgb,var(--accent) 30%,transparent);border-radius:999px;background:color-mix(in srgb,var(--accent) 9%,transparent)}
+h1{font-size:clamp(34px,7.5vw,62px);line-height:1.02;letter-spacing:-.03em;margin:.26em 0 .14em;font-weight:880;
+  background:linear-gradient(100deg,var(--fg) 30%,var(--accent) 70%,var(--accent2));
+  -webkit-background-clip:text;background-clip:text;color:transparent;background-size:200% auto;animation:shine 7s linear infinite}
+@keyframes shine{to{background-position:200% center}}
+.sub{font-size:clamp(15px,2.4vw,20px);color:var(--muted);margin:0;max-width:46ch}
+.meta{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:16px;font-size:13px;color:var(--muted)}
+.meta b{color:var(--fg);font-weight:650}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow)}
+.callout{display:flex;gap:13px;align-items:flex-start;padding:16px 18px;margin:18px 0;border-radius:16px;border:1px solid var(--line)}
+.callout.info{background:color-mix(in srgb,var(--accent) 9%,var(--card))}
+.callout.ok{background:color-mix(in srgb,var(--ok) 11%,var(--card))}
+.callout .dot{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:800;color:#fff}
+.callout.info .dot{background:var(--accent)} .callout.ok .dot{background:var(--ok)}
+.kpis{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:22px 0}
+@media(min-width:620px){.kpis{grid-template-columns:repeat(4,1fr)}}
+.kpi{padding:18px}.kpi .v{font-size:clamp(24px,5vw,30px);font-weight:850;letter-spacing:-.02em}
+.kpi .l{font-size:13px;color:var(--muted);margin-top:3px}
+.kpi .d{margin-top:8px;font-size:12px;font-weight:800;color:var(--ok);display:inline-block;padding:2px 8px;border-radius:999px;background:color-mix(in srgb,var(--ok) 14%,transparent)}
+h2{font-size:clamp(20px,3.6vw,28px);font-weight:830;letter-spacing:-.015em;margin:48px 0 14px;padding-bottom:9px;border-bottom:1px solid var(--line)}
+/* PDF -> PRSM comparison */
+.vs{display:grid;gap:14px;margin:18px 0}@media(min-width:620px){.vs{grid-template-columns:1fr auto 1fr;align-items:center}}
+.vs .arrow{display:grid;place-items:center;font-size:26px;color:var(--accent);font-weight:800}
+.panel{padding:18px;border-radius:18px;border:1px solid var(--line)}
+.panel .tag{font-size:11px;font-weight:850;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.panel.pdf{background:repeating-linear-gradient(135deg,color-mix(in srgb,var(--muted) 8%,var(--card)),color-mix(in srgb,var(--muted) 8%,var(--card)) 10px,transparent 10px,transparent 20px)}
+.panel.pdf .doc{margin-top:10px;filter:grayscale(1);opacity:.6}
+.panel.pdf .doc .bar{height:8px;border-radius:4px;background:var(--muted);margin:7px 0}
+.panel.prsm{background:linear-gradient(160deg,color-mix(in srgb,var(--accent) 12%,var(--card)),var(--card))}
+.panel.prsm .mini{margin-top:10px}
+.panel h4{margin:8px 0 2px;font-size:15px;font-weight:750}
+.panel p{margin:0;font-size:13px;color:var(--muted)}
+.seg{display:inline-flex;gap:4px;background:color-mix(in srgb,var(--line) 65%,transparent);border-radius:13px;padding:5px;margin-bottom:14px}
+.seg button{border:0;background:transparent;color:var(--muted);font:inherit;font-weight:750;font-size:14px;padding:7px 16px;border-radius:9px;cursor:pointer;transition:.2s}
+.seg button[aria-selected="true"]{background:var(--card);color:var(--fg);box-shadow:0 2px 8px rgba(0,0,0,.16)}
+.chart{padding:18px}.chart h3{margin:0 0 4px;font-size:13px;font-weight:750;color:var(--muted)}
+svg{display:block;width:100%;height:auto;overflow:visible}
+.split{display:grid;gap:16px}@media(min-width:620px){.split{grid-template-columns:1fr 1fr}}
+.legend{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:10px;font-size:13px;color:var(--muted)}
+.legend i{width:10px;height:10px;border-radius:3px;display:inline-block;margin-right:6px;vertical-align:-1px}
+.prose{font-size:16px}.prose strong{color:var(--fg)}
+.whatif{padding:20px}.whatif .big{font-size:clamp(28px,7vw,42px);font-weight:880;letter-spacing:-.02em;
+  background:linear-gradient(100deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+input[type=range]{width:100%;margin:16px 0 6px;accent-color:var(--accent)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:11px 13px;text-align:left;border-bottom:1px solid var(--line)}
+th{cursor:pointer;user-select:none;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);background:color-mix(in srgb,var(--accent) 8%,transparent)}
+th:hover{color:var(--fg)}tbody tr:last-child td{border-bottom:0}td:first-child{font-weight:700}
+.acc{margin:8px 0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
+.acc summary{padding:14px 16px;font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary::after{content:"+";color:var(--muted);font-weight:800}.acc[open] summary::after{content:"–"}
+.acc .body{padding:0 16px 16px;color:var(--muted)}
+blockquote{margin:32px 0;padding:6px 0 6px 20px;border-left:4px solid var(--accent);font-size:20px;font-style:italic;color:var(--muted)}
+blockquote cite{display:block;margin-top:8px;font-size:13px;font-style:normal;color:var(--fg)}
+.src{margin-top:18px;font-size:14px;color:var(--muted)}.src a{color:var(--accent)}
+footer{margin-top:42px;padding-top:18px;border-top:1px solid var(--line);font-size:12px;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.badge{font-weight:850;color:var(--fg)}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+</style>
+<script type="application/prsm-signature+json" id="prsm-signature">{"alg":"ed25519","author":"Sid","contentHash":"8e1732d517c12f477f2a9bf4c2a579e1a5b9940e9d7974a795401d926873b291","publicKey":"ZLaG2CPDuhjJ3Fvo6EJDoHtWLhEGh\/K+kx7n8TR6TYk=","signature":"m1mmKgeJq8JnnNpNlWqaUW0Q06f0bGzIpcYoPLHNgzRrD2FCcuDZwq3d1OX0rOogZ3i3aWaWnSTz+jLbb\/xkDg==","signedAt":"2026-06-15T12:00:00Z"}</script></head>
+<body>
+<div class="aura"><b></b><b></b><b></b></div>
+<div class="wrap">
+  <header class="hero reveal">
+    <span class="eyebrow">Lumina · Annual Review 2026</span>
+    <h1>Un anno che si esplora</h1>
+    <p class="sub">Crescita, prodotto e community in un report <strong>sealed</strong>: un file, interattivo, offline, tuo per sempre.</p>
+    <div class="meta"><span>di <b>Lumina Labs</b></span><span>13 giugno 2026</span><span>generato con <b>Claude Opus 4.8</b></span></div>
+  </header>
+
+  <div class="callout info reveal"><div class="dot">↗</div><div><strong>L'evoluzione naturale del PDF.</strong> Il PDF ha liberato il documento dalla stampante: un file, identico ovunque, tuo per sempre. PRSM eredita quelle virtù e aggiunge ciò che l'era AI chiede: dati che si esplorano, non si sfogliano.</div></div>
+
+  <div class="callout ok reveal"><div class="dot">✓</div><div><strong>Anno record.</strong> Ricavi raddoppiati, ritenzione ai massimi, prodotto raddoppiato in funzionalità — tutto qui dentro, niente da scaricare.</div></div>
+
+  <div class="kpis">
+    <div class="card kpi reveal"><div class="v" data-count="4.8" data-prefix="€" data-suffix="M">€4.8M</div><div class="l">Ricavi annui</div><div class="d">+112%</div></div>
+    <div class="card kpi reveal"><div class="v" data-count="128" data-suffix="K">128K</div><div class="l">Utenti attivi</div><div class="d">+74%</div></div>
+    <div class="card kpi reveal"><div class="v" data-count="94" data-suffix="%">94%</div><div class="l">Ritenzione</div><div class="d">+9%</div></div>
+    <div class="card kpi reveal"><div class="v" data-count="73">73</div><div class="l">NPS</div><div class="d">+11</div></div>
+  </div>
+
+  <h2 class="reveal">Perché è l'evoluzione del PDF</h2>
+  <div class="vs">
+    <div class="panel pdf reveal">
+      <div class="tag">PDF · 1993</div>
+      <div class="doc"><div class="bar" style="width:80%"></div><div class="bar" style="width:60%"></div><div class="bar" style="width:90%"></div><div class="bar" style="width:45%"></div></div>
+      <h4>Una fotografia</h4><p>Porta tutto con sé e si apre identico ovunque, offline, per decenni. Ma è fermo: lo sfogli, non lo interroghi.</p>
+    </div>
+    <div class="arrow reveal">→</div>
+    <div class="panel prsm reveal">
+      <div class="tag" style="color:var(--accent)">PRSM · 2026</div>
+      <div class="mini"><svg id="miniSpark" viewBox="0 0 240 70" preserveAspectRatio="none"></svg></div>
+      <h4>Una superficie viva</h4><p>Stesso patto — un file, sealed, offline, immortale — ma i dati si esplorano: tocchi, ordini, simuli. Generato da un'AI in un colpo.</p>
+    </div>
+  </div>
+  <div class="prose reveal" style="color:var(--muted);margin-top:6px">Stessi pregi del PDF, nuovo potere: il documento <strong>risponde alle tue domande</strong> invece di mostrarti una sola fotografia.</div>
+
+  <h2 class="reveal">Ricavi per trimestre</h2>
+  <div class="seg reveal" id="seg" role="tablist">
+    <button role="tab" aria-selected="true" data-q="0">Q1</button>
+    <button role="tab" aria-selected="false" data-q="1">Q2</button>
+    <button role="tab" aria-selected="false" data-q="2">Q3</button>
+    <button role="tab" aria-selected="false" data-q="3">Q4</button>
+  </div>
+  <div class="card chart reveal"><h3 id="qTitle">Ricavi Q1 (k€)</h3>
+    <svg id="area" viewBox="0 0 600 220" preserveAspectRatio="none" aria-hidden="true"></svg>
+  </div>
+
+  <h2 class="reveal">Da dove arrivano i ricavi</h2>
+  <div class="split">
+    <div class="card chart reveal"><h3>Per canale (%)</h3><svg id="pie" viewBox="0 0 220 220"></svg><div class="legend" id="pieLegend"></div></div>
+    <div class="card chart reveal"><h3>Per regione (%)</h3><svg id="bars" viewBox="0 0 320 200"></svg></div>
+  </div>
+
+  <h2 class="reveal">Simula il 2027</h2>
+  <div class="card whatif reveal">
+    <div>Proiezione ricavi</div>
+    <div class="big" id="proj">€7.7M</div>
+    <input type="range" id="slider" min="0" max="150" value="60">
+    <div style="color:var(--muted);font-size:13px">Crescita annua ipotizzata: <b id="growth" style="color:var(--fg)">+60%</b> · base €4.8M · valore illustrativo</div>
+  </div>
+
+  <h2 class="reveal">Prodotti top</h2>
+  <div class="card reveal" style="overflow:hidden">
+    <table id="tbl"><thead><tr>
+      <th data-k="0">Prodotto</th><th data-k="1" data-num>Ricavi</th><th data-k="2" data-num>Utenti</th><th data-k="3" data-num>Crescita</th>
+    </tr></thead><tbody></tbody></table>
+  </div>
+
+  <h2 class="reveal">Dettagli</h2>
+  <details class="acc reveal" open><summary>Momenti chiave del 2026</summary><div class="body">Lancio di Lumina Team, API pubblica, 100K utenti, Series A.</div></details>
+  <details class="acc reveal"><summary>Metodo</summary><div class="body">Dati aggregati dal warehouse interno, normalizzati per valuta. Proiezioni illustrative.</div></details>
+  <details class="acc reveal"><summary>Note</summary><div class="body">Report dimostrativo con dati fittizi, esempio del formato <strong>.prsm</strong> (sealed).</div></details>
+
+  <blockquote class="reveal">Un report non dovrebbe essere una fotografia. Dovrebbe rispondere alle tue domande.<cite>— Lumina Labs</cite></blockquote>
+  <div class="src reveal">Fonti: Dati dimostrativi (fittizi) · <a href="https://prismaview.dotsid.net/">Formato PrismaView .prsm</a></div>
+  <footer><span>Lumina Labs · Annual Review 2026</span><span class="badge">Made with PRSM · sealed</span></footer>
+</div>
+
+<script>
+(function(){
+  var C=getComputedStyle(document.documentElement);
+  var accent=C.getPropertyValue('--accent').trim()||'#6366f1', accent2=C.getPropertyValue('--accent2').trim()||'#06b6d4';
+  var muted=C.getPropertyValue('--muted').trim()||'#888', line=C.getPropertyValue('--line').trim()||'#ddd';
+  var NS='http://www.w3.org/2000/svg';
+  function el(t,a){var e=document.createElementNS(NS,t);for(var k in a)e.setAttribute(k,a[k]);return e;}
+
+  // reveal on scroll
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+  document.querySelectorAll('.reveal').forEach(function(n){io.observe(n);});
+
+  // count-up
+  document.querySelectorAll('.kpi .v').forEach(function(node){
+    var target=parseFloat(node.getAttribute('data-count'));if(isNaN(target))return;
+    var suf=node.getAttribute('data-suffix')||'',pre=node.getAttribute('data-prefix')||'',dec=(target%1!==0)?1:0,t0=null;
+    function step(ts){if(!t0)t0=ts;var p=Math.min(1,(ts-t0)/900),e=1-Math.pow(1-p,3);
+      node.textContent=pre+(target*e).toFixed(dec)+suf;if(p<1)requestAnimationFrame(step);}
+    requestAnimationFrame(step);
+  });
+
+  // mini spark in the PRSM comparison panel
+  (function(){var s=document.getElementById('miniSpark'),d=[8,14,11,20,17,28,24,36],W=240,H=70,n=d.length;
+    var mx=Math.max.apply(null,d),X=function(i){return 4+i*(W-8)/(n-1)},Y=function(v){return H-6-(v/mx)*(H-16)};
+    var defs=el('defs',{}),g=el('linearGradient',{id:'mg',x1:0,y1:0,x2:0,y2:1});
+    g.appendChild(el('stop',{offset:'0%','stop-color':accent,'stop-opacity':'0.5'}));g.appendChild(el('stop',{offset:'100%','stop-color':accent,'stop-opacity':'0'}));
+    defs.appendChild(g);s.appendChild(defs);
+    var pts=d.map(function(v,i){return X(i)+','+Y(v)}).join(' ');
+    s.appendChild(el('polygon',{points:'4,'+H+' '+pts+' '+(W-4)+','+H,fill:'url(#mg)'}));
+    s.appendChild(el('polyline',{points:pts,fill:'none',stroke:accent,'stroke-width':2.5,'stroke-linecap':'round','stroke-linejoin':'round'}));})();
+
+  // quarterly area chart
+  var Q=[{t:'Ricavi Q1 (k€)',d:[210,235,255],x:['Gen','Feb','Mar']},{t:'Ricavi Q2 (k€)',d:[300,340,360],x:['Apr','Mag','Giu']},
+         {t:'Ricavi Q3 (k€)',d:[400,430,470],x:['Lug','Ago','Set']},{t:'Ricavi Q4 (k€)',d:[540,600,660],x:['Ott','Nov','Dic']}];
+  var area=document.getElementById('area'),W=600,H=220,P=30;
+  function drawArea(q){var o=Q[q];document.getElementById('qTitle').textContent=o.t;
+    while(area.firstChild)area.removeChild(area.firstChild);
+    var defs=el('defs',{}),g=el('linearGradient',{id:'ag',x1:0,y1:0,x2:0,y2:1});
+    g.appendChild(el('stop',{offset:'0%','stop-color':accent,'stop-opacity':'0.45'}));g.appendChild(el('stop',{offset:'100%','stop-color':accent,'stop-opacity':'0'}));
+    defs.appendChild(g);area.appendChild(defs);
+    var max=Math.max.apply(null,o.d)*1.1,min=Math.min.apply(null,o.d)*0.85,span=(max-min)||1,n=o.d.length;
+    var X=function(i){return P+i*(W-2*P)/(n-1)},Y=function(v){return H-P-(v-min)/span*(H-2*P)};
+    area.appendChild(el('line',{x1:P,y1:H-P,x2:W-P,y2:H-P,stroke:line,'stroke-width':1}));
+    var pts=o.d.map(function(v,i){return X(i)+','+Y(v)}).join(' ');
+    area.appendChild(el('polygon',{points:P+','+(H-P)+' '+pts+' '+(W-P)+','+(H-P),fill:'url(#ag)'}));
+    var pl=el('polyline',{points:pts,fill:'none',stroke:accent,'stroke-width':3,'stroke-linecap':'round','stroke-linejoin':'round'});area.appendChild(pl);
+    try{var L=pl.getTotalLength();pl.style.strokeDasharray=L;pl.style.strokeDashoffset=L;pl.getBoundingClientRect();pl.style.transition='stroke-dashoffset .7s ease';pl.style.strokeDashoffset=0;}catch(e){}
+    o.d.forEach(function(v,i){area.appendChild(el('circle',{cx:X(i),cy:Y(v),r:4,fill:accent}));
+      var tx=el('text',{x:X(i),y:H-10,fill:muted,'font-size':12,'text-anchor':'middle'});tx.textContent=o.x[i];area.appendChild(tx);
+      var vt=el('text',{x:X(i),y:Y(v)-10,fill:muted,'font-size':11,'text-anchor':'middle'});vt.textContent=v;area.appendChild(vt);});}
+  var seg=document.getElementById('seg');
+  seg.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;
+    [].forEach.call(seg.children,function(c){c.setAttribute('aria-selected','false')});b.setAttribute('aria-selected','true');drawArea(+b.dataset.q);});
+  drawArea(0);
+
+  // donut
+  var pieData=[['Mobile',46],['Web',33],['API',14],['Partner',7]],pieCols=[accent,accent2,'#a78bfa','#f59e0b'];
+  var pie=document.getElementById('pie'),cx=110,cy=110,r=78,ir=46,a0=-Math.PI/2;
+  pieData.forEach(function(d,i){var frac=d[1]/100,a1=a0+frac*2*Math.PI;
+    var x0=cx+r*Math.cos(a0),y0=cy+r*Math.sin(a0),x1=cx+r*Math.cos(a1),y1=cy+r*Math.sin(a1);
+    var xi0=cx+ir*Math.cos(a1),yi0=cy+ir*Math.sin(a1),xi1=cx+ir*Math.cos(a0),yi1=cy+ir*Math.sin(a0),big=frac>0.5?1:0;
+    pie.appendChild(el('path',{d:'M'+x0+','+y0+' A'+r+','+r+' 0 '+big+' 1 '+x1+','+y1+' L'+xi0+','+yi0+' A'+ir+','+ir+' 0 '+big+' 0 '+xi1+','+yi1+' Z',fill:pieCols[i]}));a0=a1;});
+  document.getElementById('pieLegend').innerHTML=pieData.map(function(d,i){return '<span><i style="background:'+pieCols[i]+'"></i>'+d[0]+' '+d[1]+'%</span>';}).join('');
+
+  // region bars
+  var bars=document.getElementById('bars'),bd=[['EMEA',38],['AMER',31],['APAC',21],['LATAM',10]],bp=46,maxb=40;
+  bd.forEach(function(d,i){var y=14+i*46,w=(320-bp-12)*(d[1]/maxb);
+    var t=el('text',{x:0,y:y+18,fill:muted,'font-size':12});t.textContent=d[0];bars.appendChild(t);
+    var rect=el('rect',{x:bp,y:y,width:0,height:22,rx:6,fill:accent});bars.appendChild(rect);
+    setTimeout(function(){rect.style.transition='width .7s ease';rect.setAttribute('width',w);},120+i*90);
+    var vt=el('text',{x:bp+w+6,y:y+17,fill:muted,'font-size':12});vt.textContent=d[1]+'%';bars.appendChild(vt);});
+
+  // what-if
+  var s=document.getElementById('slider'),proj=document.getElementById('proj'),growth=document.getElementById('growth');
+  function upd(){var g=+s.value;growth.textContent='+'+g+'%';proj.textContent='€'+(4.8*(1+g/100)).toFixed(1)+'M';}
+  s.addEventListener('input',upd);upd();
+
+  // sortable table
+  var rows=[['Lumina Pro','€2.1M','52K','+88%'],['Lumina Team','€1.4M','31K','+140%'],['Lumina API','€0.8M','12K','+205%'],['Lumina Free','€0.5M','33K','+44%']];
+  var tb=document.querySelector('#tbl tbody'),dir=1,lastK=-1;
+  function num(v){return parseFloat((''+v).replace(/[^0-9.]/g,''))||0;}
+  function render(){tb.innerHTML=rows.map(function(r){return '<tr>'+r.map(function(c){return '<td>'+c+'</td>'}).join('')+'</tr>'}).join('');}
+  document.querySelectorAll('#tbl th').forEach(function(th){th.addEventListener('click',function(){var k=+th.dataset.k;dir=(k===lastK)?-dir:1;lastK=k;
+    var isNum=th.hasAttribute('data-num');rows.sort(function(a,b){return isNum?(num(a[k])-num(b[k]))*dir:a[k].localeCompare(b[k])*dir;});render();});});
+  render();
+})();
+</script>
+</body>
+</html>

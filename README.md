@@ -77,6 +77,23 @@ python3 tools/validate_prsm.py your-report.prsm
 
 Checks the format marker and the content model (structure); the presentation is intentionally free. Works on `.prsm`, `.html` and raw `.json` models.
 
+## 🔏 Sign & verify
+
+A `.prsm` can be **cryptographically signed** (Ed25519) so anyone can confirm it
+wasn't tampered with. The signature, public key and author travel **inside** the
+file; signing happens on-device (e.g. in PrismaView) and the private key never
+leaves it.
+
+```bash
+pip install cryptography
+python3 tools/verify_prsm.py examples/lumina-2026.signed.prsm
+# → VALID — signed by 'Sid'  ·  key 599D A40B 755F 2C7F
+```
+
+This proves **integrity** (the file is byte-identical to when it was signed) and
+that the holder of a key signed it; the **identity is self-asserted** — compare
+the key fingerprint out-of-band to confirm *who*. Full scheme in [SPEC.md → Signing](SPEC.md#signing-optional).
+
 ## 📄 Example
 
 [`examples/lumina-2026.prsm`](examples/lumina-2026.prsm) — a real, sealed, interactive report (open it in a browser, or see it [live](https://prismaview.dotsid.net/examples/lumina-2026.html)).

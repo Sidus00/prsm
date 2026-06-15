@@ -96,6 +96,36 @@ shot — no builder.
 Validate structure with `python3 report-format/validate_prsm.py file.prsm`
 (checks the marker + content model; presentation is intentionally free).
 
+## Signing (optional)
+
+A `.prsm` can be cryptographically **signed**, so anyone can verify it hasn't
+been tampered with.
+
+- **Algorithm:** Ed25519.
+- **What's signed:** the *canonical* document — the whole file with the
+  signature element removed. Any change to the content (model or presentation)
+  invalidates the signature.
+- **Where it lives:** one element in `<head>`:
+  ```html
+  <script type="application/prsm-signature+json" id="prsm-signature">
+  {"alg":"ed25519","author":"…","publicKey":"<base64>","signature":"<base64>","signedAt":"<ISO-8601>","contentHash":"<sha256-hex>"}
+  </script>
+  ```
+- **Canonicalization:** remove the `prsm-signature` element from the HTML; the
+  remaining UTF-8 bytes are the signed message. `publicKey` (32 B) and
+  `signature` (64 B) are raw Ed25519 values, base64. `contentHash` is the
+  SHA-256 (hex) of the canonical bytes (informational).
+- **Verify:** extract the block, recompute the canonical bytes, check the Ed25519
+  signature against the embedded `publicKey`. Valid ⇒ the file is byte-identical
+  to when it was signed.
+
+**Trust model:** this proves **integrity** and that the holder of a key signed
+it; the **identity is self-asserted** (no CA). Compare the key fingerprint
+(SHA-256 of the public key) out-of-band to confirm *who*. Signing happens
+on-device (e.g. in PrismaView); the private key never leaves the device.
+
+Reference verifier: [`tools/verify_prsm.py`](tools/verify_prsm.py).
+
 ## Compatibility
 
 - **Any browser**: opens a sealed file directly (self-contained HTML, offline).
